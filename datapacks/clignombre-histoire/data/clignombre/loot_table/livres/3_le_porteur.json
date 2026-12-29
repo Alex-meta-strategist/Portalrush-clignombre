@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Carnet d'un porteur"
+                },
+                "author": "Tobin, porteur",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Elle m'a engagé pour descendre des livres. Vingt-deux caisses. Elle les a tous écrits, elle n'en a lu aucun."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Au carrefour, j'ai crié : « Oriel ! Votre caisse ! »\n\nElle a regardé derrière elle pour voir à qui je parlais."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les statues la suivaient comme des chiens. Dès qu'elle se retournait, elles se cachaient les yeux.\n\nJe crois que c'était par politesse."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Il y a une corde blanche au plafond. Je n'ai pas apporté de corde."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

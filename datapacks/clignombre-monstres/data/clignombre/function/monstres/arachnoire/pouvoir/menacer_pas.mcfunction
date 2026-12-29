@@ -1,0 +1,30 @@
+# Descend jusqu'au sol.
+scoreboard players add #pas clignombre.monstres.var 1
+execute if score #pas clignombre.monstres.var matches 40.. run return 0
+execute if block ~ ~-1 ~ #clignombre:transparent positioned ~ ~-1 ~ run return run function clignombre:monstres/arachnoire/pouvoir/menacer_pas
+execute rotated ~0 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~15 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~30 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~45 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~60 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~75 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~90 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~105 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~120 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~135 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~150 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~165 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~180 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~195 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~210 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~225 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~240 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~255 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~270 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~285 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~300 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~315 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~330 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+execute rotated ~345 0 run particle minecraft:dust{color:[0.6,0.1,0.85],scale:2} ^ ^.15 ^4.6 .1 0 .1 0 3 force @a[distance=..64]
+particle minecraft:block{block_state:"minecraft:deepslate_tiles"} ~ ~.1 ~ 2 .1 2 0.1 50 force @a[distance=..64]
+playsound minecraft:block.deepslate_tiles.break hostile @a[distance=..48] ~ ~ ~ 1.6 0.4

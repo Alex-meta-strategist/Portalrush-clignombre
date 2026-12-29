@@ -1,0 +1,12 @@
+# Guettepierre, animation « death », pose 14
+scoreboard players set @s moteur.pose 15
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os1] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[-0.1424f,-2.41215f,0.3998f],left_rotation:[0.66f,0.0426f,0.0664f,0.7471f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os2] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[-0.2685f,-3.58605f,-0.5052f],left_rotation:[0.4667f,-0.0199f,-0.8789f,0.0966f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os3] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[-0.7983f,-2.64125f,0.2913f],left_rotation:[0.935f,0.0682f,-0.3213f,0.1334f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os4] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[-0.9696f,-2.41535f,0.0897f],left_rotation:[0.6069f,0.2654f,-0.1936f,0.7237f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[-1.1691f,-2.63805f,-0.1907f],left_rotation:[0.2442f,0.3224f,-0.0633f,0.9124f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os6] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0.5693f,-2.20045f,0.7001f],left_rotation:[0.9024f,0.0174f,0.3678f,0.224f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0.7316f,-2.02875f,0.4684f],left_rotation:[0.4779f,-0.2484f,0.2718f,0.7975f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os8] run data merge entity @s {start_interpolation:0,interpolation_duration:6,transformation:{translation:[0.9374f,-2.32565f,0.3166f],left_rotation:[0.0151f,-0.351f,0.1112f,0.9296f],scale:[1f,1f,1f],right_rotation:[0f,0f,0f,1f]}}
+execute if block ~ ~-2.79 ~ #clignombre:transparent run tp @s ~ ~-0.5 ~

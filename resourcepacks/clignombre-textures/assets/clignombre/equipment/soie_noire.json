@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "clignombre:soie_noire"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "clignombre:soie_noire"
+      }
+    ]
+  }
+}

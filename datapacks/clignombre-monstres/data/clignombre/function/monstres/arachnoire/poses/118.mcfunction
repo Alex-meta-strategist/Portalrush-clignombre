@@ -1,0 +1,11 @@
+# Arachnoire, animation « monter », pose 41
+scoreboard players set @s moteur.pose 119
+scoreboard players add @s moteur.suite 2
+execute on passengers if entity @s[tag=moteur.os0] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.2654f,0.1235f,0.2294f],left_rotation:[-0.0162f,-0.4408f,-0.0332f,0.8968f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[-0.0984f,1.8119f,1.2243f],left_rotation:[-0.1128f,-0.5693f,0.336f,0.7418f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os11] run data merge entity @s {start_interpolation:0,interpolation_duration:7,transformation:{translation:[1.1589f,1.7645f,0.3135f],left_rotation:[-0.2209f,-0.2812f,0.2772f,0.8918f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os17] run data merge entity @s {start_interpolation:0,interpolation_duration:3,transformation:{translation:[3.5697f,-0.5403f,-2.1313f],left_rotation:[-0.1418f,-0.4806f,-0.105f,0.859f],scale:[2.0084f,2.0084f,2.0084f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os18] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[-2.2718f,0.1391f,1.5398f],left_rotation:[0.1343f,-0.4698f,0.0467f,0.8713f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os19] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[-3.1174f,-1.8714f,1.1489f],left_rotation:[0.1343f,-0.4698f,0.0467f,0.8713f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os20] run data merge entity @s {start_interpolation:0,interpolation_duration:5,transformation:{translation:[-2.3375f,-1.9346f,2.3182f],left_rotation:[0.1343f,-0.4698f,0.0467f,0.8713f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on vehicle at @s rotated ~ 0 run function clignombre:monstres/arachnoire/coup/monter_64

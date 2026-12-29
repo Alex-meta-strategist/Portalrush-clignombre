@@ -1,0 +1,9 @@
+# Arachnoire, animation « idle », pose 6
+scoreboard players set @s moteur.pose 44
+scoreboard players add @s moteur.suite 4
+execute on passengers if entity @s[tag=moteur.os0] run data merge entity @s {start_interpolation:0,interpolation_duration:21,transformation:{translation:[0f,0.11634f,0.375f],left_rotation:[0f,0f,0f,1f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os5] run data merge entity @s {start_interpolation:0,interpolation_duration:21,transformation:{translation:[-2.3844f,1.42104f,0.9645f],left_rotation:[-0.0012f,0.2141f,0.0056f,0.9768f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os7] run data merge entity @s {start_interpolation:0,interpolation_duration:21,transformation:{translation:[2.3984f,1.42084f,0.9329f],left_rotation:[-0.0012f,-0.2017f,-0.0056f,0.9794f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os18] run data merge entity @s {start_interpolation:0,interpolation_duration:19,transformation:{translation:[-0.0422f,0.24654f,2.6193f],left_rotation:[0.0001f,-0.0283f,0f,0.9996f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os19] run data merge entity @s {start_interpolation:0,interpolation_duration:17,transformation:{translation:[-0.8079f,-1.58676f,3.6195f],left_rotation:[-0.0032f,-0.0296f,-0.0001f,0.9996f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}
+execute on passengers if entity @s[tag=moteur.os20] run data merge entity @s {start_interpolation:0,interpolation_duration:15,transformation:{translation:[0.5903f,-1.59786f,3.7127f],left_rotation:[-0.0065f,-0.031f,-0.0002f,0.9995f],scale:[1.5f,1.5f,1.5f],right_rotation:[0f,0f,0f,1f]}}

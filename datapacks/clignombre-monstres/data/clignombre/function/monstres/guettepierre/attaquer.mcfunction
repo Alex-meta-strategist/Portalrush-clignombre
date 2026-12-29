@@ -1,0 +1,13 @@
+# Guettepierre. Choisit une attaque selon la distance (#p1 proche, #p2 moyenne, #p3 loin) et le hasard (#h).
+scoreboard players set #p1 moteur.var 0
+scoreboard players set #p2 moteur.var 0
+scoreboard players set #p3 moteur.var 0
+execute on vehicle at @s if entity @a[tag=moteur.proie,distance=..8] run scoreboard players set #p3 moteur.var 1
+execute if score #autres moteur.var matches 1.. on vehicle at @s if entity @e[tag=moteur.proie,distance=..8] run scoreboard players set #p3 moteur.var 1
+execute if score #p3 moteur.var matches 0 run return 0
+execute on vehicle at @s if entity @a[tag=moteur.proie,distance=..3.0] run scoreboard players set #p2 moteur.var 1
+execute if score #autres moteur.var matches 1.. on vehicle at @s if entity @e[tag=moteur.proie,distance=..3.0] run scoreboard players set #p2 moteur.var 1
+execute on vehicle at @s if entity @a[tag=moteur.proie,distance=..2.4] run scoreboard players set #p1 moteur.var 1
+execute if score #autres moteur.var matches 1.. on vehicle at @s if entity @e[tag=moteur.proie,distance=..2.4] run scoreboard players set #p1 moteur.var 1
+execute store result score #h moteur.var run random value 1..100
+execute if score #p1 moteur.var matches 1 run return run function clignombre:monstres/guettepierre/action/griffer

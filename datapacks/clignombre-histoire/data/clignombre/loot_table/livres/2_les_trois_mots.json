@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Les trois mots"
+                },
+                "author": "(le nom est effacé)",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "J'ai appris à écrire dans une vallée où les pierres marchent. Leurs signes sont les seuls que je n'oublie pas."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "À gauche de ma porte, j'ai gravé ce que je réparais là-bas.\n\nEn dessous, ce qu'on trouve quand on les ouvre."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "À droite, ce que je ne regarde plus. Il y a une femme dedans, et elle ne me dit rien."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Ma porte ne s'ouvre qu'à mon nom.\n\nC'est une très bonne serrure. Même moi, je ne peux plus entrer."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

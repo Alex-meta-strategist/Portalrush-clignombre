@@ -1,0 +1,38 @@
+{
+  "type": "minecraft:set_components",
+  "components": {
+    "minecraft:lore": [
+      {
+        "text": "Un coup sur trois envoie voler tout ce qui entoure la cible",
+        "color": "gray",
+        "italic": false
+      },
+      {
+        "text": "Rare, niveau 1",
+        "color": "#5ee6f0",
+        "italic": false
+      },
+      [
+        "",
+        {
+          "text": "",
+          "font": "affinites:icones",
+          "color": "white",
+          "italic": false
+        },
+        {
+          "text": " +7 End",
+          "color": "#c58bff",
+          "italic": false
+        }
+      ]
+    ],
+    "minecraft:custom_data": {
+      "arme": "clignombre:masse",
+      "affinites": {
+        "end": 7
+      }
+    },
+    "minecraft:rarity": "rare"
+  }
+}

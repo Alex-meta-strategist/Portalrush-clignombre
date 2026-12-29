@@ -1,0 +1,43 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Écrit sur de la soie"
+                },
+                "author": "Sans signature",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Elle ne mange pas les gens. Elle mange ce qu'ils oublient.\n\nPar ici, on oublie beaucoup."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Vingt-deux caisses de livres. Il ne reste que les couvertures."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Elle a huit yeux et ne cligne d'aucun.\n\nC'est pour ça que les statues lui obéissent."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "clignombre:item/armures/soie_noire_torse"
+  }
+}

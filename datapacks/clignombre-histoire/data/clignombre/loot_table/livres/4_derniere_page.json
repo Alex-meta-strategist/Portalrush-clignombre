@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Dernière page"
+                },
+                "author": "Oriel",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Oriel.\n\nC'était donc ça. C'est court. J'aurais dû m'en souvenir."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les Guettepierres ne sont pas méchants. Je les ai taillés pour qu'on les regarde.\n\nQuand personne ne regarde, ils viennent demander pourquoi."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Je tissais des phrases pour ne rien perdre. Un soir, quelque chose s'est mis à tisser aussi, plus bas, dans le noir."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Prends mon burin. Il se souvient de la pierre mieux que moi.\n\nEt si tu remontes dans la vallée, dis-leur bonjour. Ils sauront de la part de qui."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

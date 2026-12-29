@@ -1,0 +1,48 @@
+{
+  "type": "minecraft:chest",
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "minecraft:item",
+          "name": "minecraft:written_book",
+          "modifier": {
+            "type": "minecraft:set_components",
+            "components": {
+              "minecraft:written_book_content": {
+                "title": {
+                  "raw": "Mise en garde"
+                },
+                "author": "(le nom est effacé)",
+                "pages": [
+                  {
+                    "raw": {
+                      "text": "Si tu lis ceci, la porte noire s'est ouverte. Dommage."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "Les statues ne bougent pas quand on les regarde.\n\nJ'insiste sur le mot « quand »."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "L'épée les repousse. Rien ne les blesse, sauf une pioche, et il faut insister.\n\nJe t'en laisse. Moi, je n'ai plus le cœur à les casser."
+                    }
+                  },
+                  {
+                    "raw": {
+                      "text": "À plusieurs, un seul regard suffit.\n\nDécidez tout de suite qui ne cligne pas."
+                    }
+                  }
+                ],
+                "resolved": true
+              }
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

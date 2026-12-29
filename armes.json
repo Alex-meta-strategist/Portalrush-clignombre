@@ -1,0 +1,72 @@
+{
+  "crochet": {
+    "nom": "Crochet de Filoche",
+    "couleur": "light_purple",
+    "description": "Un coup sur trois colle la cible au sol",
+    "objet": "iron_sword",
+    "degats": 9,
+    "coups_par_seconde": 2.0,
+    "usure": 900,
+    "pouvoir": true,
+    "rarete": "uncommon",
+    "affinite": "end"
+  },
+  "patte_crachesoie": {
+    "nom": "Patte de Crachesoie",
+    "couleur": "light_purple",
+    "description": "Pique de très loin",
+    "objet": "iron_spear",
+    "degats": 13,
+    "coups_par_seconde": 1.2,
+    "allonge": 2,
+    "usure": 1000,
+    "rarete": "rare",
+    "affinite": "end"
+  },
+  "masse": {
+    "nom": "Poing de Guettepierre",
+    "couleur": "gray",
+    "description": "Un coup sur trois envoie voler tout ce qui entoure la cible",
+    "objet": "iron_axe",
+    "degats": 19,
+    "coups_par_seconde": 0.85,
+    "usure": 1200,
+    "enchantements": {
+      "knockback": 2
+    },
+    "pouvoir": true,
+    "rarete": "rare",
+    "affinite": "end"
+  },
+  "burin": {
+    "nom": "Burin d'Oriel",
+    "couleur": "light_purple",
+    "description": "Une pioche. Chaque coup compte triple sur les statues",
+    "objet": "diamond_pickaxe",
+    "degats": 12,
+    "coups_par_seconde": 1.4,
+    "usure": 2200,
+    "enchantements": {
+      "efficiency": 3,
+      "unbreaking": 3
+    },
+    "rarete": "epic",
+    "affinite": "end"
+  },
+  "dard": {
+    "nom": "Dard d'Arachnoire",
+    "couleur": "dark_purple",
+    "description": "Toutes les 6 s, enferme dans la soie tous les ennemis autour de la cible",
+    "objet": "netherite_sword",
+    "degats": 17,
+    "coups_par_seconde": 1.4,
+    "usure": 2600,
+    "enchantements": {
+      "sharpness": 3,
+      "unbreaking": 3
+    },
+    "pouvoir": true,
+    "rarete": "epic",
+    "affinite": "end"
+  }
+}
